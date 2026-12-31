@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide · Hisaab</title>
+<meta name="description" content="User guide of Hisaab, an expense tracker and bill splitter for Android.">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#FFFDF7;color:#1B2447;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:#B3141D;color:#fff}
+header div,main,footer{max-width:46rem;margin:0 auto;padding:1rem 1.25rem}
+header a{color:#fff;text-decoration:none;margin-right:1.1rem;display:inline-block;padding:.35rem 0}
+header a.home{font-weight:700;font-size:1.25rem}
+header a[aria-current]{text-decoration:underline;text-underline-offset:.3em}
+h1{font-size:1.9rem;line-height:1.25;margin:1rem 0}
+h2{font-size:1.35rem;margin:2.2rem 0 .6rem;padding-top:.6rem;border-top:1px solid #E3DCC8}
+a{color:#A3121A}
+img{max-width:100%;height:auto;border:1px solid #E3DCC8;border-radius:12px;margin:0 .5rem .5rem 0;vertical-align:top}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .6rem;border:1px solid #E3DCC8}
+code{background:#F3EEDF;padding:.1em .3em;border-radius:4px;font-size:.92em}
+footer{border-top:1px solid #E3DCC8;margin-top:3rem;font-size:.9rem;color:#4A5170}
+</style>
+</head>
+<body>
+<header><div><a class="home" href="index.html">Hisaab</a><nav aria-label="Pages"><a href="privacy-policy.html">Privacy policy</a><a href="delete-account.html">Delete your account</a><a href="user-guide.html" aria-current=page>User guide</a><a href="chat-rules.html">Chat rules</a></nav></div></header>
+<main>
+<h1 id="hisaab-user-guide">Hisaab user guide</h1>
+<p>Hisaab splits bills with friends and keeps track of your own spending. It's free, has no ads, and works without internet.</p>
+<p><strong>New here?</strong> The app has a two-minute tutorial: a practice trip you tap through. Open <strong>Settings → Tutorial</strong> any time. This guide covers everything, with pictures from a real trek of six friends (their names are changed).</p>
+<p><strong>Contents</strong></p>
+<ul>
+<li><a href="#get-started">Get started</a></li>
+<li><a href="#home">Home</a></li>
+<li><a href="#make-a-group">Make a group</a></li>
+<li><a href="#add-a-bill">Add a bill</a></li>
+<li><a href="#discounts-and-deposits">Discounts and deposits</a></li>
+<li><a href="#see-and-change-bills">See and change bills</a></li>
+<li><a href="#who-owes-whom-and-settling-up">Who owes whom, and settling up</a></li>
+<li><a href="#what-the-trip-cost-each-person">What the trip cost each person</a></li>
+<li><a href="#share-the-group-with-friends">Share the group with friends</a></li>
+<li><a href="#your-own-money">Your own money</a></li>
+<li><a href="#bring-in-or-take-out-your-data">Bring in or take out your data</a></li>
+<li><a href="#change-the-look">Change the look</a></li>
+<li><a href="#privacy-and-safety">Privacy and safety</a></li>
+<li><a href="#questions-and-problems">Questions and problems</a></li>
+</ul>
+<h2 id="get-started">Get started</h2>
+<ol type="1">
+<li>Open the app and tap <strong>Get started</strong>.</li>
+<li>Pick a look. You can change it later.</li>
+<li>Type your name. Add your UPI ID if you want friends to be able to pay you with one tap.</li>
+<li>Choose where to start: the tutorial, a new group, a friend, or your own spending.</li>
+</ol>
+<p>
+<img loading="lazy" src="guide/01-look.webp" width="240" alt="Pick a look: small previews">
+<img loading="lazy" src="guide/02-name.webp" width="240" alt="Your name and UPI ID">
+</p>
+
+<h2 id="home">Home</h2>
+<p>Home shows where you stand with everyone.</p>
+<ul>
+<li><strong>To get</strong> is money friends owe you. <strong>To give</strong> is what you owe them. Tap a name to open that group.</li>
+<li>Below it is what this month has cost you, your share only, and the latest changes.</li>
+<li>The <strong>+</strong> button at the bottom adds a bill from anywhere.</li>
+</ul>
+<p><img loading="lazy" src="guide/03-home.webp" width="240" alt="Home: to get, to give, and this month"></p>
+
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>At the bottom</th>
+<th>What's there</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Home</strong></td>
+<td>Who owes whom, this month</td>
+</tr>
+<tr class="even">
+<td><strong>Groups</strong></td>
+<td>Trips, your flat, friends</td>
+</tr>
+<tr class="odd">
+<td><strong>+</strong></td>
+<td>Add a bill</td>
+</tr>
+<tr class="even">
+<td><strong>Insights</strong></td>
+<td>Where your money goes, budgets</td>
+</tr>
+<tr class="odd">
+<td><strong>Bills</strong></td>
+<td>Payments found in SMS, repeating bills, rules</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="make-a-group">Make a group</h2>
+<ol type="1">
+<li><strong>Groups → +</strong> at the top.</li>
+<li>Give it a name and choose the kind: trip, home, couple, event or other.</li>
+<li>Add people by name. They don't need the app, and you can add more later under the group's <strong>Settings</strong>.</li>
+<li>For a trip, add the dates to see spending day by day.</li>
+<li>Tap <strong>Create group</strong>.</li>
+</ol>
+<p><img loading="lazy" src="guide/04-new-group.webp" width="240" alt="New group form"></p>
+
+<p>Splitting something with one person only? Use <strong>Groups → Add friend</strong> instead.</p>
+<h2 id="add-a-bill">Add a bill</h2>
+<ol type="1">
+<li>Open the group and tap <strong>Add expense</strong>.</li>
+<li>Type the amount and what it was for. The category is filled in for you; change it if it's wrong.</li>
+<li><strong>Paid by:</strong> tap who paid. If several people paid, tap <strong>Multiple people</strong> and enter each amount.</li>
+<li><strong>Split:</strong> everyone is included to begin with. Tap a name to leave that person out.</li>
+<li>Tap <strong>Save</strong>.</li>
+</ol>
+<p>
+<img loading="lazy" src="guide/06-add.webp" width="240" alt="Amount, description and category">
+<img loading="lazy" src="guide/07-split.webp" width="240" alt="Who paid and an equal split">
+<img loading="lazy" src="guide/08-shares.webp" width="240" alt="Split by shares">
+</p>
+
+<p><strong>Other ways to split</strong></p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Choose</th>
+<th>When</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Equal</strong></td>
+<td>Everyone pays the same</td>
+<td>Dinner for six</td>
+</tr>
+<tr class="even">
+<td><strong>Exact ₹</strong></td>
+<td>You know each person's amount</td>
+<td>Each ordered something different</td>
+</tr>
+<tr class="odd">
+<td><strong>%</strong></td>
+<td>By percentage</td>
+<td>Rent 60 / 40</td>
+</tr>
+<tr class="even">
+<td><strong>Shares</strong></td>
+<td>Some count more than once</td>
+<td>A couple counts as 2</td>
+</tr>
+<tr class="odd">
+<td><strong>±</strong></td>
+<td>Equal, with extras for some</td>
+<td>One person had dessert for ₹100 more</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Also on this screen</strong></p>
+<ul>
+<li><strong>Date:</strong> today or yesterday with one tap. For any other day tap <strong>Other day</strong> and pick it in the calendar. Tap the month's name to jump to another month or year.</li>
+<li><strong>Time:</strong> a new bill gets the time you add it. Tap the time to change or remove it. If you pick another day, tap <strong>Add time</strong> to give the bill one.</li>
+<li><strong>Repeat:</strong> for rent or a subscription, weekly, monthly or yearly.</li>
+<li><strong>Currency:</strong> tap <strong>INR</strong> next to the amount. The exchange rate of that day is saved with the bill.</li>
+<li><strong>Receipt:</strong> add a photo.</li>
+</ul>
+<h2 id="discounts-and-deposits">Discounts and deposits</h2>
+<p><strong>A discount or refund.</strong> In the group tap <strong>Discount</strong>, enter how much came back and who got it. Tick the bills it was off, and it's shared the way those bills were. If you don't tick any, you choose who shares it.</p>
+<p><img loading="lazy" src="guide/09-discount.webp" width="240" alt="A discount off chosen bills"></p>
+
+<p><strong>A deposit.</strong> On a trip, friends often hand one person money in advance for bookings. That isn't spending, so it shouldn't count as anyone's cost:</p>
+<ol type="1">
+<li>Add it as a bill <strong>paid by</strong> the person who gave the money and <strong>split</strong> only to the person who received it.</li>
+<li>Save it, open it again, and tap <strong>This was a deposit</strong>.</li>
+</ol>
+<p>Who owes whom stays right, and the trip's total isn't inflated.</p>
+<h2 id="see-and-change-bills">See and change bills</h2>
+<p>The <strong>Expenses</strong> tab lists every bill, newest first unless you sort it another way. The last column is about you:</p>
+<ul>
+<li><strong>Plus:</strong> you paid for others, and you get this back.</li>
+<li><strong>Minus:</strong> your share of a bill someone else paid.</li>
+<li><strong>Not involved:</strong> you're not part of it.</li>
+</ul>
+<p><img loading="lazy" src="guide/05-bills.webp" width="240" alt="All bills of the trip"></p>
+
+<ul>
+<li><strong>Tap a bill</strong> to change it, comment on it, or delete it. Its date and time can be changed too, however old it is.</li>
+<li><strong>Within a day,</strong> bills with a time come first, the latest on top. Bills without one follow: that's everything added before times existed, or imported without them. Open one and tap <strong>Add time</strong> if you'd like to set it, or see <a href="#fix-the-timeline">Fix the timeline</a>. Payments go by the same rule.</li>
+<li>Use <strong>You lent</strong>, <strong>You borrowed</strong> or <strong>Not involved</strong> to filter.</li>
+<li>Tap the magnifying glass to search. Write it the way you'd say it: <em>paid by Arjun</em>, <em>food over 500</em>, <em>last month</em>.</li>
+</ul>
+<p><img loading="lazy" src="guide/22-search.webp" width="240" alt="Search: paid by Arjun"></p>
+
+<h3 id="sort-the-list">Sort the list</h3>
+<p>Tap <strong>Sort</strong> above the list and pick <strong>Newest first</strong>, <strong>Oldest first</strong> or <strong>Biggest amount first</strong>. Your phone remembers it for that group, and your friends' phones don't change.</p>
+<h3 id="fix-the-timeline">Fix the timeline</h3>
+<p>Were the bills entered late, or on the wrong day? Put them in the order they happened, and Hisaab sets their dates and times to match.</p>
+<ol type="1">
+<li>Tap <strong>Sort → Fix timeline</strong>. The list shows every day with what happened on it.</li>
+<li>Hold the three lines at the right of a bill or payment and drag it up or down. Near the edge of the screen the list scrolls along. Drop it under another day, and it takes that day's date.</li>
+<li>Look at what changes: each new date or time stands under its bill, with the old one beside it.</li>
+<li>Tap <strong>Fix</strong>. <strong>Cancel</strong> leaves everything as it was.</li>
+</ol>
+<p><strong>Rather not drag?</strong> Tap a bill there to get buttons that move it up, down, to the top or to the bottom. They also work with a screen reader.</p>
+<p>Good to know:</p>
+<ul>
+<li><strong>The new time lies between the bills above and below it.</strong> Moved between 9:00 am and 11:00 am, a bill gets 10:00 am. If you know the exact time, open the bill and set it there.</li>
+<li><strong>What you didn't move stays.</strong> A time someone typed in is only touched when there isn't a single minute left between two bills. A bill without a time gets one if it now comes after a bill that has one, because within a day the ones without a time count as the earliest.</li>
+<li><strong>Amounts, shares, balances and saved exchange rates never change.</strong></li>
+<li><strong>Everyone in the group sees the new dates and times.</strong> Your friends get one notification for the whole fix, not one for each bill.</li>
+<li><strong>A day that isn't in the list?</strong> Open the bill and pick it in the calendar. For a trip with a start and an end date, all its days are there.</li>
+</ul>
+<h2 id="who-owes-whom-and-settling-up">Who owes whom, and settling up</h2>
+<p>The <strong>Balances</strong> tab adds up all the bills and suggests the fewest payments that clear everyone.</p>
+<p>
+<img loading="lazy" src="guide/10-balances.webp" width="240" alt="Suggested payments">
+<img loading="lazy" src="guide/11-settle.webp" width="240" alt="Record a payment">
+</p>
+
+<ul>
+<li><strong>Remind</strong> sends a message with the amount through WhatsApp or any app. With your UPI ID in it, the friend can pay from the message.</li>
+<li><strong>Settle</strong> records a payment. Pay by UPI from there, or tap <strong>Record cash payment</strong>. You can change the amount if only part was paid.</li>
+<li><strong>To correct a payment later,</strong> tap it in the <strong>Expenses</strong> tab. Change the amount, the date or the time and tap <strong>Save</strong>, or delete it there. Everyone in the group sees the change.</li>
+<li><strong>Simplify debts</strong> can be turned off to see debts exactly as they arose.</li>
+</ul>
+<p>Hisaab never moves money itself. UPI payments happen in your own UPI app.</p>
+<h2 id="what-the-trip-cost-each-person">What the trip cost each person</h2>
+<p>Paying a bill isn't the same as what the trip cost you. Someone may have paid ₹61,586 when their own share was ₹19,186.</p>
+<p>The <strong>Summary</strong> tab opens with what the group spent and <strong>your share</strong> of it:</p>
+<ul>
+<li><strong>All time</strong> adds up everything since the first bill.</li>
+<li><strong>By month</strong> shows one month beside the two before it. Use the arrows, or tap a bar, to open another month.</li>
+</ul>
+<p>A trip opens on All time, any other group on its latest month. Deposits and settle-ups aren't spending, so they're left out, and discounts come off.</p>
+<p>Below that, <strong>Day-wise spending</strong> has a total for each day. Tap a day to see the bills it adds up, with who paid and discounts taken off. Tap a bill there to open it, or the day again to close the list.</p>
+<p><strong>Cost per member</strong> comes next:</p>
+<ul>
+<li><strong>Total cost</strong> is that person's share of everything, whoever paid.</li>
+<li><strong>Paid</strong> is what they paid in bills.</li>
+<li>Under the name you see deposits given or received, and how much came from their <strong>own pocket</strong>.</li>
+</ul>
+<p>
+<img loading="lazy" src="guide/12-summary.webp" width="240" alt="Total and spending per day">
+<img loading="lazy" src="guide/13-cost.webp" width="240" alt="Cost per member">
+</p>
+
+<p><strong>Share with the group</strong> makes a picture of this list for your chat, with a drawn background, a photo that comes with the app or your own photo:</p>
+<ol type="1">
+<li>Swipe through the backgrounds and tap one. The big picture below shows what you'll send, and Hisaab remembers your choice for the next trip.</li>
+<li>For a photo of your own, tap <strong>Your photo</strong>, then <strong>Take photo</strong> or <strong>Choose photo</strong>. You can change or remove it there later. The photo stays on your phone: only the finished picture is shared.</li>
+<li>Tap <strong>Send picture</strong> and pick the chat.</li>
+</ol>
+<p><strong>Send as text</strong> has the same in words, to copy or to have read out. Your friends don't need the app for either.</p>
+<h2 id="share-the-group-with-friends">Share the group with friends</h2>
+<p>Friends can see the same bills and balances on their own phones, and add bills too.</p>
+<p><strong>You, once:</strong></p>
+<ol type="1">
+<li><strong>Settings → Account &amp; sync.</strong> Enter your email, then the code you receive. There's no password.</li>
+<li>Open the group → <strong>Settings</strong> → <strong>Share group link</strong>, and send the message to your group chat. The one link works for everybody.</li>
+</ol>
+<p>To invite one friend only, tap <strong>Invite</strong> next to their name instead. The message says whose it is; send it to that friend and nobody else.</p>
+<p><strong>Your friend:</strong></p>
+<ol type="1">
+<li>Installs Hisaab and taps the link in the message. If the link doesn't open: <strong>Groups → Join with an invite</strong>, and paste the whole message.</li>
+<li>Signs in with their own email.</li>
+<li>With the group link: picks <strong>their own name</strong>, then taps <strong>Join as …</strong>. With a personal invite: checks that the name on the screen is theirs, then taps <strong>I'm …, join</strong>.</li>
+</ol>
+<p>
+<img loading="lazy" src="guide/14-sign-in.webp" width="240" alt="Sign in with email">
+<img loading="lazy" src="guide/15-invite.webp" width="240" alt="Invite next to each member">
+<img loading="lazy" src="guide/16-join.webp" width="240" alt="Paste the invite">
+<img loading="lazy" src="guide/17-joined.webp" width="240" alt="The friend sees the group from their own side">
+</p>
+
+<blockquote>
+<p><strong>Only one person creates the group.</strong> If a friend makes their own copy or imports the same file, there will be two groups.</p>
+</blockquote>
+<ul>
+<li><strong>The group link</strong> works for 7 days. Whoever has it can see the names in the group and join as one that's still free, so keep it in your group chat. Switch it off any time under group → <strong>Settings</strong>.</li>
+<li><strong>A personal invite</strong> works once and expires after 14 days.</li>
+<li><strong>Not on the list?</strong> Add the friend's name under <strong>Members</strong>. The same link then shows it.</li>
+<li><strong>Opened someone else's invite?</strong> If you're already in the group, Hisaab tells you and changes nothing.</li>
+</ul>
+<p><strong>Notifications.</strong> When someone adds, changes or deletes something, the others get a message such as <em>Asha added “Dinner” · ₹1,500. Your share ₹500.</em> Turn kinds on and off, and set quiet hours, under <strong>Settings → Notifications</strong>. By default nothing is shown from 10 pm to 8 am; it waits until morning.</p>
+<p><strong>Chat.</strong> Each group has a <strong>Chat</strong> tab, and every bill can have comments. So a question like "which cab was this?" stays with the bill it's about.</p>
+<p>
+<img loading="lazy" src="guide/18-chat.webp" width="240" alt="Group chat">
+<img loading="lazy" src="guide/25-notifications.webp" width="240" alt="Notification settings">
+</p>
+
+<h2 id="your-own-money">Your own money</h2>
+<p>Hisaab also tracks what you spend alone. Choose <strong>Personal</strong> at the top when you add a bill, and add your salary with <strong>Home → Add income</strong>.</p>
+<p><strong>Bills from bank SMS.</strong> Copy one or more bank messages, open <strong>Bills</strong>, paste, and tap <strong>Find transactions</strong>. Each payment becomes a draft for you to add or dismiss. OTPs are ignored. In the Google Play version you can also let the app read new bank SMS and payment notifications by itself (<strong>Settings → Bank SMS</strong> and <strong>Auto-capture payments</strong>). The app keeps what it reads from a message, like the amount and who was paid, but never its words.</p>
+<p><strong>Older bank messages (Google Play version).</strong> In <strong>Bills</strong>, open <strong>Older bank messages</strong>, choose <strong>90 days</strong>, <strong>6 months</strong> or <strong>1 year</strong>, and tap <strong>Find older payments</strong>. The first time, the app shows what it reads and Android asks you to allow SMS. A long inbox is sorted into months: add the ones you want, then <strong>Dismiss all</strong> clears the rest of a month.</p>
+<p><strong>Already typed it in?</strong> When a message has the same or a similar amount as something you added around that day, the two are shown together:</p>
+<ul>
+<li><strong>Yes, link it:</strong> they belong together. The message leaves the inbox, and what you added stays as it is.</li>
+<li><strong>Pick another:</strong> choose the right one from a list, or search.</li>
+<li><strong>It's new:</strong> you hadn't added it yet. The buttons to add it appear.</li>
+</ul>
+<p><strong>Paid one bill in two goes?</strong> Say lunch was ₹850, and then ₹40 more for a soda. If you added one bill of ₹890, the two payments are shown together: <strong>Yes, link both</strong>. If you added nothing yet, <strong>Add as one expense</strong> makes one bill of them. If they have nothing to do with each other, tap <strong>They're separate</strong>.</p>
+<p>If only one of them is linked, Hisaab says how much of the bill is still open, and offers the other payment for it when it comes in. Open the bill and tap <strong>Bank payments</strong> to see what is linked, take one off, add another, or say <strong>That's all of it</strong>.</p>
+<p><strong>A small payment is missing?</strong> Banks may send no text for payments of ₹500 or less. Turn on <strong>Auto-capture payments</strong> (Google Play version) to pick those up from your payment app's notifications, or add them by hand.</p>
+<p>If the payment went to a friend you owe, <strong>Settle up with …</strong> records it on the day it happened. Every step has <strong>Undo</strong> or can be changed later.</p>
+<p><strong>Insights</strong> shows your spending by day, category and month, counting only your share of shared bills. Tap a category to see its bills.</p>
+<p>
+<img loading="lazy" src="guide/19-inbox.webp" width="240" alt="A payment found in a bank SMS">
+<img loading="lazy" src="guide/20-insights.webp" width="240" alt="Spending this month">
+<img loading="lazy" src="guide/21-categories.webp" width="240" alt="Spending by category">
+</p>
+
+<ul>
+<li><strong>Budgets:</strong> Settings → Budgets. Set a monthly limit for everything or one category. You're told at 80% and when it's used up.</li>
+<li><strong>Repeating bills:</strong> Bills → Recurring.</li>
+<li><strong>Rules:</strong> Bills → Rules. For example, anything with "Swiggy" is always Food.</li>
+</ul>
+<h2 id="bring-in-or-take-out-your-data">Bring in or take out your data</h2>
+<ul>
+<li><strong>Import a trip:</strong> Settings → <em>Your data</em> → <strong>Import expenses (CSV)</strong>. The screen shows the format. Pick which name in the file is you: if you skipped setup it becomes your name, and if it differs from your name you choose which one friends see. Importing the same file again adds nothing twice.</li>
+<li><strong>Export:</strong> Settings → <em>Your data</em>. Expenses and income as spreadsheets, a monthly statement as PDF, or everything as one file.</li>
+</ul>
+<p><img loading="lazy" src="guide/27-import.webp" width="240" alt="Import from a spreadsheet"></p>
+
+<blockquote>
+<p>The full backup file (JSON) is for your records: the app can't load it back yet. To keep a copy you can restore, sign in under <strong>Account &amp; sync</strong>.</p>
+</blockquote>
+<h2 id="change-the-look">Change the look</h2>
+<p><strong>Settings → Look</strong> has seven, in light and dark: Bahi khata, Station board, Faces, Silent, Minimal, Professional and Classic. Only your phone changes.</p>
+<p>
+<img loading="lazy" src="guide/05-bills.webp" width="200" alt="Bahi khata">
+<img loading="lazy" src="guide/28-station-bills.webp" width="200" alt="Station board">
+<img loading="lazy" src="guide/29-faces-bills.webp" width="200" alt="Faces">
+<img loading="lazy" src="guide/30-silent-bills.webp" width="200" alt="Silent">
+<img loading="lazy" src="guide/31-minimal-bills.webp" width="200" alt="Minimal">
+<img loading="lazy" src="guide/32-professional-bills.webp" width="200" alt="Professional">
+<img loading="lazy" src="guide/33-classic-bills.webp" width="200" alt="Classic">
+</p>
+
+<h2 id="privacy-and-safety">Privacy and safety</h2>
+<ul>
+<li>Without an account, Hisaab keeps everything on your phone and uploads nothing.</li>
+<li>If Android's own backup is on, Google keeps a copy of the app's data for you, so it comes back on a new phone. The words of bank messages aren't in it.</li>
+<li>With an account, your data is also stored on Hisaab's server, which the developer runs and can technically access. Friends see only the groups you share with them, never your personal expenses or income.</li>
+<li><strong>App lock:</strong> Settings → Privacy &amp; security. Use your fingerprint or phone PIN, and hide the app in the recent-apps list.</li>
+<li><strong>Delete your account:</strong> Settings → Account &amp; sync → <strong>Delete account…</strong> (<a href="delete-account.html">what is deleted</a>).</li>
+<li><strong>Erase this phone:</strong> Settings → Privacy &amp; security → <strong>Erase</strong>.</li>
+</ul>
+<p>More: <a href="privacy-policy.html">privacy policy</a> · <a href="chat-rules.html">chat rules</a></p>
+<h2 id="questions-and-problems">Questions and problems</h2>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Problem</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>A friend can't see the group</strong></td>
+<td>They must join from <em>your</em> group link or invite. Being on the testers list only lets them install the app.</td>
+</tr>
+<tr class="even">
+<td><strong>"This invite link isn't valid"</strong></td>
+<td>Update Hisaab: versions from before the group link can't open one. If the app is up to date, ask for a new link.</td>
+</tr>
+<tr class="odd">
+<td><strong>Two copies of the group</strong></td>
+<td>Someone created or imported it a second time. In the copy nobody joined, tap <strong>Settle</strong> on each payment (this changes only that copy), then group → Settings → <strong>Delete group</strong>.</td>
+</tr>
+<tr class="even">
+<td><strong>A change hasn't arrived</strong></td>
+<td>Open the app and wait a minute, or tap Settings → Account &amp; sync → <strong>Sync now</strong>. Both phones need internet.</td>
+</tr>
+<tr class="odd">
+<td><strong>A friend doesn't see the time of a bill or payment</strong></td>
+<td>They need the newest Hisaab. Until they update they see the date only, and their changes don't erase the time.</td>
+</tr>
+<tr class="even">
+<td><strong>No sign-in code</strong></td>
+<td>Check spam and wait a minute. Then tap <em>Send a new code</em>.</td>
+</tr>
+<tr class="odd">
+<td><strong>No notifications</strong></td>
+<td>Settings → Notifications: allowed, <em>Group changes</em> on, and not in quiet hours? On Xiaomi, Oppo, Vivo, Realme and OnePlus also turn on <em>Autostart</em> for Hisaab and set battery to <em>No restrictions</em> in the phone's settings.</td>
+</tr>
+<tr class="even">
+<td><strong>Someone "paid" much more than others</strong></td>
+<td>See <em>Cost per member</em>. Paid can include money friends gave as deposits; <em>own pocket</em> shows the rest.</td>
+</tr>
+<tr class="odd">
+<td><strong>"App not installed" when updating</strong></td>
+<td>The new version comes from a different source (Google Play or a file). <strong>Don't uninstall before you've signed in and seen <em>Synced just now</em>:</strong> uninstalling erases what's only on the phone.</td>
+</tr>
+<tr class="even">
+<td><strong>Something looks broken</strong></td>
+<td>Settings → Diagnostics → <strong>Share logs</strong>, and send it to the developer.</td>
+</tr>
+</tbody>
+</table></div>
+
+</main>
+<footer>© 2026 nanda-1243. All rights reserved. Questions: <a href="mailto:nandagopal1000gb@gmail.com">nandagopal1000gb@gmail.com</a></footer>
+</body>
+</html>
